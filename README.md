@@ -1,4 +1,4 @@
-# OTC Symptom Relief Assistant
+# PharmaPal
 
 A simple, rule-based web app that suggests over-the-counter (OTC) medications based on symptoms and safety exceptions. This is **not** a diagnosis tool—it is informational only.
 
