@@ -14,6 +14,7 @@ A simple, rule-based web app that suggests over-the-counter (OTC) medications ba
 - Allergy / exception input
 - Hardcoded recommendation rules
 - Top 3 results with basic allergy filtering
+- Integrated with Health Canada drug API
 
 ## Getting started
 
@@ -55,9 +56,8 @@ mobile/          # iOS app (Expo)
 
 ## Roadmap (from project plan)
 
-1. **Phase 3** — Connect Health Canada drug API
-2. **Phase 4** — Expand safety logic (contraindications, age, duplicates)
-3. **Phase 5** — UX polish (loading states, suggestions, mobile)
+1. **Phase 3** — Expand safety logic (contraindications, age, duplicates)
+2. **Phase 4** — UX polish (loading states, suggestions, mobile)
 
 ## Deploy
 
